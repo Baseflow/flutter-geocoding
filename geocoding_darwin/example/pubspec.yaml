@@ -3,7 +3,8 @@ description: "Demonstrates how to use the geocoding_darwin plugin."
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
 environment:
-  sdk: ^3.8.1
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
   baseflow_plugin_template: ^2.2.1

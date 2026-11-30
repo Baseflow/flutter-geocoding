@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Raises the minimum SDK to Dart 3.12 and Flutter 3.44.
+
 ## 1.0.3
 
 - Moves `pigeon` from `dependencies` to `dev_dependencies`. Pigeon is a
