@@ -5,7 +5,8 @@ import 'package:pigeon/pigeon.dart';
 @ConfigurePigeon(
   PigeonOptions(
     dartOut: 'lib/src/geocoding/geocoding.g.dart',
-    swiftOut: 'darwin/geocoding_darwin/Sources/geocoding_darwin/Geocoding/GeocodingLibrary.g.swift',
+    swiftOut:
+        'darwin/geocoding_darwin/Sources/geocoding_darwin/Geocoding/GeocodingLibrary.g.swift',
   ),
 )
 /// The floor of a building on which the user’s device is located.
