@@ -1,3 +1,8 @@
+## 5.1.1
+
+- Updates the example app to Gradle 9.9.2 and Android Gradle Plugin 9.1.1.
+  Flutter 3.50 requires at least Gradle 9.3.1 and AGP 9.1.1.
+
 ## 5.1.0
 
 - Updates minimum supported SDK version to Flutter 3.44/Dart 3.12.
