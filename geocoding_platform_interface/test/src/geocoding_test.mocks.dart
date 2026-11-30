@@ -35,14 +35,15 @@ class MockGeocodingPlatformFactory extends _i1.Mock
   @override
   _i2.Geocoding createGeocoding(_i4.GeocodingCreationParams? params) =>
       (super.noSuchMethod(
-        Invocation.method(#createGeocoding, [params]),
-        returnValue: _FakeGeocoding_0(
-          this,
-          Invocation.method(#createGeocoding, [params]),
-        ),
-        returnValueForMissingStub: _FakeGeocoding_0(
-          this,
-          Invocation.method(#createGeocoding, [params]),
-        ),
-      ) as _i2.Geocoding);
+            Invocation.method(#createGeocoding, [params]),
+            returnValue: _FakeGeocoding_0(
+              this,
+              Invocation.method(#createGeocoding, [params]),
+            ),
+            returnValueForMissingStub: _FakeGeocoding_0(
+              this,
+              Invocation.method(#createGeocoding, [params]),
+            ),
+          )
+          as _i2.Geocoding);
 }
