@@ -1,3 +1,7 @@
+## 5.1.0
+
+- Raises the minimum SDK to Dart 3.12 and Flutter 3.44.
+
 ## 5.0.1
 
 - Fixes the `locale` parameter of the `Geocoding` constructor being ignored (#324).
