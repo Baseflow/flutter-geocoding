@@ -22,9 +22,8 @@ class Geocoding {
   /// platform.
   Geocoding._fromPlatformCreationParams(
     pi.GeocodingCreationParams params, {
-    Locale? locale,
-  }) : _locale = locale,
-       _geocoding = pi.GeocodingPlatformFactory.instance!.createGeocoding(
+    this._locale,
+  }) : _geocoding = pi.GeocodingPlatformFactory.instance!.createGeocoding(
          params,
        );
 
