@@ -7,13 +7,14 @@ environment:
   flutter: ">=3.44.0"
 
 dependencies:
-  baseflow_plugin_template: ^2.2.1
+  baseflow_plugin_template: ^3.0.0
   flutter:
     sdk: flutter
 
   geocoding_darwin:
     path: ../
   cupertino_icons: ^1.0.8
+  material_ui: ^1.0.0
   url_launcher: ^6.3.1
 
 dev_dependencies:
