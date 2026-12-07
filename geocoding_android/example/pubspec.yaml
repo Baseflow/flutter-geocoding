@@ -6,7 +6,7 @@ environment:
   sdk: ^3.8.1
 
 dependencies:
-  baseflow_plugin_template: ^2.2.1
+  baseflow_plugin_template: ^3.0.0
   flutter:
     sdk: flutter
 
