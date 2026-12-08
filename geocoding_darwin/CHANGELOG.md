@@ -1,3 +1,13 @@
+## 1.1.1
+
+- Fixes an iOS/macOS crash (`SIGABRT`) when a pending `CLGeocoder` request
+  completes after the Flutter engine detaches. Fixes #327.
+
+## 1.1.0
+
+- Raises the minimum SDK to Dart 3.12 and Flutter 3.44.
+- Migrates the example app to `baseflow_plugin_template` 3.0.0 and from `package:flutter/material.dart`, which Flutter 3.47 deprecated, to `package:material_ui`.
+
 ## 1.0.3
 
 - Moves `pigeon` from `dependencies` to `dev_dependencies`. Pigeon is a
