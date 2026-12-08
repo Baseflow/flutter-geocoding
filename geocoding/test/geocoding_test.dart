@@ -11,17 +11,18 @@ final mockLocation = Location(
 );
 
 const mockPlacemark = Placemark(
-    administrativeArea: 'Overijssel',
-    country: 'Netherlands',
-    isoCountryCode: 'NL',
-    locality: 'Enschede',
-    name: 'Gronausestraat',
-    postalCode: '',
-    street: 'Gronausestraat 710',
-    subAdministrativeArea: 'Enschede',
-    subLocality: 'Enschmarke',
-    subThoroughfare: '',
-    thoroughfare: 'Gronausestraat');
+  administrativeArea: 'Overijssel',
+  country: 'Netherlands',
+  isoCountryCode: 'NL',
+  locality: 'Enschede',
+  name: 'Gronausestraat',
+  postalCode: '',
+  street: 'Gronausestraat 710',
+  subAdministrativeArea: 'Enschede',
+  subLocality: 'Enschmarke',
+  subThoroughfare: '',
+  thoroughfare: 'Gronausestraat',
+);
 
 void main() {
   group('Geocoding', () {
@@ -29,8 +30,9 @@ void main() {
 
     setUp(() {
       platform = MockGeocodingPlatform(const GeocodingCreationParams());
-      GeocodingPlatformFactory.instance =
-          MockGeocodingPlatformFactory(platform);
+      GeocodingPlatformFactory.instance = MockGeocodingPlatformFactory(
+        platform,
+      );
     });
 
     test('locationFromAddress', () async {
