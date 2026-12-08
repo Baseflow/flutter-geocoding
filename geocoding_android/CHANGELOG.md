@@ -1,5 +1,6 @@
 ## 5.1.1
 
+- Runs the deprecated pre-API 33 `Geocoder.getFromLocation` and `Geocoder.getFromLocationName` lookups on a background thread instead of the platform main thread, preventing ANRs on Android 12 and lower when the geocoding service is slow.
 - Updates the example app to Gradle 9.9.2 and Android Gradle Plugin 9.1.1.
   Flutter 3.50 requires at least Gradle 9.3.1 and AGP 9.1.1.
 - Migrates the example app to `baseflow_plugin_template` 3.0.0 and from `package:flutter/material.dart`, which Flutter 3.47 deprecated, to `package:material_ui`.
