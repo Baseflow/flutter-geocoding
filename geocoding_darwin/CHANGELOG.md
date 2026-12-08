@@ -1,3 +1,8 @@
+## 1.0.4
+
+- Fixes an iOS/macOS crash (`SIGABRT`) when a pending `CLGeocoder` request
+  completes after the Flutter engine detaches. Fixes #327.
+
 ## 1.0.3
 
 - Moves `pigeon` from `dependencies` to `dev_dependencies`. Pigeon is a
