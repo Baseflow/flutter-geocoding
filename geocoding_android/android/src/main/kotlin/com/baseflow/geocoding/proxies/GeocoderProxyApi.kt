@@ -100,11 +100,10 @@ class GeocoderProxyApi(pigeonRegistrar: AndroidGeocoderLibraryPigeonProxyApiRegi
         lookup: () -> List<Address?>?
     ) {
         check(pigeonRegistrar is ProxyApiRegistrar) { "The pigeonRegistrar is not an instance of ProxyApiRegistrar." }
-        val registrar = pigeonRegistrar as ProxyApiRegistrar
 
         executor.execute {
             val result = runCatching(lookup)
-            registrar.runOnMainThread { callback(result) }
+            pigeonRegistrar.runOnMainThread { callback(result) }
         }
     }
 

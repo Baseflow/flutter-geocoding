@@ -28,11 +28,11 @@ class GeocodeListenerProxyApi(pigeonRegistrar: AndroidGeocoderLibraryPigeonProxy
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
     class GeocodeListenerImpl(val api: GeocodeListenerProxyApi) : Geocoder.GeocodeListener {
         override fun onGeocode(addresses: List<Address?>) {
-            api.pigeonRegistrar.runOnMainThread { api.onGeocode(this, addresses) { null } };
+            api.pigeonRegistrar.runOnMainThread { api.onGeocode(this, addresses) {} };
         }
 
         override fun onError(errorMessage: String?) {
-            api.pigeonRegistrar.runOnMainThread { api.onError(this, errorMessage) { null } };
+            api.pigeonRegistrar.runOnMainThread { api.onError(this, errorMessage) {} };
         }
     }
 

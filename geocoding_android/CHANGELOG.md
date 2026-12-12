@@ -1,3 +1,7 @@
+## 5.1.2
+
+- Fixes the Kotlin compiler warnings "Expression is unused" and "Cast is redundant".
+
 ## 5.1.1
 
 - Runs the deprecated pre-API 33 `Geocoder.getFromLocation` and `Geocoder.getFromLocationName` lookups on a background thread instead of the platform main thread, preventing ANRs on Android 12 and lower when the geocoding service is slow.
