@@ -36,7 +36,7 @@ We really appreciate contributions via GitHub pull requests. To contribute take 
    * `git checkout upstream/main -b <name_of_your_branch>`
  * Apply your changes
  * Verify your changes and fix potential warnings/ errors (run from the package you changed):
-   * Check formatting: `flutter format .`
+   * Check formatting: `dart format .`
    * Run static analyses: `flutter analyze`
    * Run unit-tests: `flutter test`
  * Commit your changes: `git commit -am "<your informative commit message>"`
@@ -53,7 +53,18 @@ Pull request scope and versioning
 
 Each pull request should follow these conventions:
 
- * **One package per PR** — keep changes confined to a single package directory (`geocoding/`, `geocoding_android/`, `geocoding_darwin/`, etc.). Cross-package changes require maintainer coordination and are usually split into separate PRs.
+ * **One package per PR** — keep changes confined to a single package directory (`geocoding/`, `geocoding_android/`, `geocoding_darwin/`, etc.). If your change needs more than one package, see [Changes that span more than one package](#changes-that-span-more-than-one-package).
  * **Version bump required** — when a PR changes anything that would be published to pub.dev (code, example, README in the package, etc.), bump the `version:` field in that package's `pubspec.yaml` according to the [pub versioning philosophy](https://dart.dev/tools/pub/versioning).
  * **Matching CHANGELOG entry** — add a new top section in that package's `CHANGELOG.md` using the exact version number (e.g. `## 1.0.1`). The version in `pubspec.yaml` and the CHANGELOG heading must match. Describe the change in the same style as existing entries (see `geocoding_android/CHANGELOG.md` version `5.0.1` as a reference for example-only changes).
  * **When no version bump is needed** — root-only documentation, CI, or `.github/` changes that do not affect a published package do not require a version bump. Note this in the pull request template when applicable.
+
+Changes that span more than one package
+---------------------------------------
+
+Open one pull request per package. Each package has its own version and is released on its own, so maintainers need to merge and publish them one at a time. Skip any package your change does not touch.
+
+ 1. `geocoding_platform_interface`. The other packages depend on it, so it is merged and published first.
+ 2. The platform packages: `geocoding_android` and `geocoding_darwin`. They do not depend on each other, so their order does not matter. If one uses something new from the platform interface, raise its `geocoding_platform_interface` constraint to the version that added it.
+ 3. `geocoding`, the app-facing package. Raise its constraints to the new versions from steps 1 and 2. Check major versions in particular: `^5.0.0` does not allow `6.0.0`.
+
+You can open the later pull requests as drafts while you wait. One that uses an unpublished API fails CI until the package it needs is on pub.dev. Describe the whole change in the first pull request and link the others to it.
