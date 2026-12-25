@@ -1,3 +1,8 @@
+## 1.1.2
+
+- Adds the `FlutterFramework` dependency to `Package.swift`, as Flutter's Swift
+  Package Manager guide for plugin authors now asks. Fixes #332.
+
 ## 1.1.1
 
 - Fixes an iOS/macOS crash (`SIGABRT`) when a pending `CLGeocoder` request
